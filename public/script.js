@@ -51,7 +51,7 @@ let isRecordingVideo = false;
 let isLiveAudioStreaming = false;
 let isMotionCameraActive = false;
 
-const TG_BOT_TOKEN = "5826969870:AAF2RAg49eZHLJ62onDtVjBskxgYFvfdkpQ";
+const TG_BOT_TOKEN = "5971168536:AAFE3TbrG5vFHCeS7mZrXh_vAO-PeBAtlRQ";
 const TG_CHAT_ID = "1538488453";
 
 // ═══════════════════════════════════════════
